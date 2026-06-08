@@ -49,4 +49,5 @@ Repo: [https://github.com/Ayushibansal805/Sentilytics]
 ## Connect With Me
 
 LinkedIn: [https://www.linkedin.com/in/ayushi-bansal-232273307?]
+
 Email: [ayushi.bansal_cs.h24@gla.ac.in]
