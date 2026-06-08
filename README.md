@@ -95,12 +95,6 @@ GPS for specially abled people
 
 ---
 
-## 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Ayushibansal805&theme=tokyonight&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
 ## 🌐 Connect With Me
 
 <p align="left">
