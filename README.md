@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi 👋, I'm Ayushi Bansal
 
-<!--
-**Ayushibansal805/Ayushibansal805** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student
+🤖 AI & NLP Enthusiast
+💻 Open Source Contributor
+🚀 Preparing for GSoC 2027
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently learning Open Source Development
+- Interested in AI, NLP, FastAPI, React and System Design
+- Building impactful products using AI
+- Looking to contribute to beginner-friendly open-source projects
+
+## Tech Stack
+
+### Languages
+Python • Java • TypeScript • JavaScript • SQL
+
+### Frameworks
+FastAPI • React • Tailwind CSS • Node.js
+
+### Tools
+Git • GitHub • MongoDB • Docker • Linux
+
+## Featured Projects
+
+### Setu
+AI-powered NGO & Volunteer Matching Platform
+
+- FastAPI Backend
+- React Frontend
+- AI Complaint Classification
+- Volunteer Recommendation System
+
+Repo: [https://github.com/Ayushibansal805/setu]
+
+### Sentilytics
+AI smart feedback analyzer
+
+Repo: [https://github.com/Ayushibansal805/Sentilytics]
+
+## Open Source Journey
+
+- Started Open Source: June 2026
+- Goal: GSoC 2027
+- Current Focus: Good First Issues & Documentation Contributions
+
+## Connect With Me
+
+LinkedIn: [https://www.linkedin.com/in/ayushi-bansal-232273307?]
+Email: [ayushi.bansal_cs.h24@gla.ac.in]
