@@ -40,6 +40,13 @@ AI smart feedback analyzer
 
 Repo: [https://github.com/Ayushibansal805/Sentilytics]
 
+## Github Stats 
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ayushibansal805&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushibansal805&layout=compact)
+
+
 ## Open Source Journey
 
 - Started Open Source: June 2026
