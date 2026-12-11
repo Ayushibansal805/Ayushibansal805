@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ayushi-bansal-232273307"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ayushib905@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <img src="https://komarev.com/ghpvc/?username=Ayushibansal805&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views">
 </p>
 
 ---
@@ -17,9 +18,16 @@
 - 🎓 Third-year B.Tech (Hons.) CSE – AI & Data Analytics at **GLA University, Mathura** (2024–2028)
 - 🔐 Working on **RAG security**: detecting poisoned retrieval contexts and localizing malicious passages
 - 👁️ Built a real-time computer vision assistant for visually impaired users
-- 💼 AI Intern at **NextNation** (Jul–Aug 2026)
-- 🏆 Top 15 at Deviathon 2.0 (GLA University) · 1st Runner-Up at DataDash · Hacksagon 2025 Finalist
+- 🔎 Open to **AI/ML, GenAI and research internships**
 - 📫 Reach me at: **ayushib905@gmail.com**
+
+---
+
+## 💼 Experience
+
+**AI Intern, NextNation** · Jul 2026 – Aug 2026
+- Worked with datasets, ML models and AI tools to support AI-based solutions
+- Tested, debugged and evaluated AI applications to improve performance and reliability
 
 ---
 
@@ -44,6 +52,8 @@ Trust Propagation lifted passage-localization ROC-AUC from **93.54% to 94.32%**,
 
 `Python` `PyTorch` `Hugging Face` `Set Transformer` `Attention-MIL` `Contriever`
 
+🔗 [View Repo](https://github.com/Ayushibansal805/RAG_Rescue)
+
 ---
 
 ### 👁️ Drishti-AI
@@ -58,6 +68,14 @@ Turns live camera input into audio-based guidance so users can avoid obstacles a
 `PyTorch` `YOLOv8` `U-Net` `OpenCV` `Flask`
 
 🔗 [View Repo](https://github.com/Ayushibansal805/Drishti-AI)
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **1st Runner-Up**, DataDash data visualization competition (Power BI + DAX)
+- 🏅 **Top 15**, Deviathon 2.0, GLA University
+- 🎯 Finalist, Hacksagon 2025 (IIITV Gwalior) · Round 2, Adobe University Hackathon 2026 · Participant, Amazon ML Challenge 2026
 
 ---
 
@@ -90,11 +108,17 @@ Turns live camera input into audio-based guidance so users can avoid obstacles a
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Ayushibansal805&theme=tokyonight)](https://git.io/streak-stats)
+<p align="center">
+  <a href="https://github.com/Ayushibansal805">
+    <img src="https://ghchart.rshah.org/7c3aed/Ayushibansal805" alt="Contribution chart" width="90%">
+  </a>
+</p>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ayushibansal805&theme=tokyo-night)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ayushibansal805&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+</p>
 
 ---
 
